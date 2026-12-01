@@ -1,11 +1,11 @@
 {
-  "version": "1.0.20",
-  "notes": "Updates Command to Buzz v1.0.9 with Mesh dependency, Codex recovery and thread improvements.",
-  "pub_date": "2026-12-01T17:43:23Z",
+  "version": "1.0.21",
+  "notes": "Create and back up a local key when joining a self-hosted community by invite.",
+  "pub_date": "2026-12-01T22:57:21Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0JIUWxBelpWRExZYnp1eWRwaWt0VkgwU2JtRlFKSDVQd1RJQ1dCa0dqeDVVRGxlNXZ4alZ1cWQzMWVVV0h1emgzK3VDSmxPa1Q1TkxQNTNKRjFpSFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ2OTYyCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjIwLTBhMDNiZGYxLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjAKdjhYMjJYZk84QStnZzloYXpvUjF6Z0piRmEyREQ2MmRnTmdscHBlQlRuVDJ1bVI1R1AxQXE4OXQrQzZ5amt4U2hDU2EzbjRldVZUdW9zRFpoa2w2Qmc9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.20/AI-Mee-Command-1.0.20-0a03bdf1.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0MrLzg5OVVHTnV3SGRSQktQbEVHNTVCWmxVMGthaFVGR05SL0ZtR0F1NTZ1REFZd2d1MTJXTDg1MThMbVlRcnIvVmRRY0NrSDBCbkdCTU9TQUdnWXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYzMjE1CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjIxLWYzMDM3YzEwLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjEKcTlVVmJ4VElWR3JzNkdDdDdIclFCczF0RXlEajJ0VnRxUnpka1RRMzRLNjRPN2hFbC9GZHJnMmJ4eTZ6ckJLTENva1huVUZJSzQ0K2g3WUR3WjFDQXc9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.21/AI-Mee-Command-1.0.21-f3037c10.app.tar.gz"
     }
   }
 }

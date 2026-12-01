@@ -1,11 +1,11 @@
 {
-  "version": "1.0.19",
-  "notes": "Shows the last direct reply time and makes the open thread easier to spot in the channel.",
-  "pub_date": "2026-11-26T07:17:24Z",
+  "version": "1.0.20",
+  "notes": "Updates Command to Buzz v1.0.9 with Mesh dependency, Codex recovery and thread improvements.",
+  "pub_date": "2026-12-01T17:43:23Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY09jYlZHYk8xNkR5a2hyRUhYR25WMjV5NHBjKzlaWWUydGd2L3ZiWlNyZWY2ZHAzcmE2R3E1czk5YUROZUtRdjlzVktSaWlPSzl6OHRjaUJEYm4wTEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Njc3NDE1CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjE5LTA0YmI3NzhmLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMTkKbGZCanpreTYxT3Vzblc3Q2dHTGIwSmxYcDlTVnptNkNDaGs5eERqcmNQMjdzRnI5Sy9zVkJsRzRURFNQZWVtaU5JYm5zM0VOZjBqTTJDTXlYbGxNQ2c9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.19/AI-Mee-Command-1.0.19-04bb778f.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0JIUWxBelpWRExZYnp1eWRwaWt0VkgwU2JtRlFKSDVQd1RJQ1dCa0dqeDVVRGxlNXZ4alZ1cWQzMWVVV0h1emgzK3VDSmxPa1Q1TkxQNTNKRjFpSFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ2OTYyCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjIwLTBhMDNiZGYxLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjAKdjhYMjJYZk84QStnZzloYXpvUjF6Z0piRmEyREQ2MmRnTmdscHBlQlRuVDJ1bVI1R1AxQXE4OXQrQzZ5amt4U2hDU2EzbjRldVZUdW9zRFpoa2w2Qmc9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.20/AI-Mee-Command-1.0.20-0a03bdf1.app.tar.gz"
     }
   }
 }

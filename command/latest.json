@@ -1,11 +1,11 @@
 {
-  "version": "1.0.21",
-  "notes": "Create and back up a local key when joining a self-hosted community by invite.",
-  "pub_date": "2026-12-01T22:57:21Z",
+  "version": "1.0.22",
+  "notes": "Read details messages in full in chat. Longer opening paragraphs send on the first try, and notifications still show the opening paragraph.",
+  "pub_date": "2026-12-05T11:41:28Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0MrLzg5OVVHTnV3SGRSQktQbEVHNTVCWmxVMGthaFVGR05SL0ZtR0F1NTZ1REFZd2d1MTJXTDg1MThMbVlRcnIvVmRRY0NrSDBCbkdCTU9TQUdnWXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYzMjE1CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjIxLWYzMDM3YzEwLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjEKcTlVVmJ4VElWR3JzNkdDdDdIclFCczF0RXlEajJ0VnRxUnpka1RRMzRLNjRPN2hFbC9GZHJnMmJ4eTZ6ckJLTENva1huVUZJSzQ0K2g3WUR3WjFDQXc9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.21/AI-Mee-Command-1.0.21-f3037c10.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY01YMXB0LzRmN2VXVmFsdVliZjRaSEt1Y2p6TDBjQjJ0RjJEdURleUUyNkk4dG5LMk9nejZvUDdodUczQ1lzRW5rZnJKSk9IYVVBRTVzVThNMFEyd3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDcwODcwCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjIyLTBhNDA2NTY5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjIKN1o4UmRPU2wxUUpCei9DR3ljanYxZTRmU2JrbEt0bWc4di9tb3Mxek1TblBrQ016MFdVOGxoS2UrWDNCcU9NaGx0cE8yL3Myc0xldDk4MGFaNWFCQ1E9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.22/AI-Mee-Command-1.0.22-0a406569.app.tar.gz"
     }
   }
 }

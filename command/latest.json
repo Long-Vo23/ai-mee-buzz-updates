@@ -1,11 +1,11 @@
 {
-  "version": "1.0.22",
-  "notes": "Read details messages in full in chat. Longer opening paragraphs send on the first try, and notifications still show the opening paragraph.",
-  "pub_date": "2026-12-05T11:41:28Z",
+  "version": "1.0.23",
+  "notes": "Updates Command to official Buzz v1.0.11 with faster startup and Markdown, redesigned channel settings, and Docs previews.",
+  "pub_date": "2026-12-06T01:18:09Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY01YMXB0LzRmN2VXVmFsdVliZjRaSEt1Y2p6TDBjQjJ0RjJEdURleUUyNkk4dG5LMk9nejZvUDdodUczQ1lzRW5rZnJKSk9IYVVBRTVzVThNMFEyd3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDcwODcwCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjIyLTBhNDA2NTY5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjIKN1o4UmRPU2wxUUpCei9DR3ljanYxZTRmU2JrbEt0bWc4di9tb3Mxek1TblBrQ016MFdVOGxoS2UrWDNCcU9NaGx0cE8yL3Myc0xldDk4MGFaNWFCQ1E9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.22/AI-Mee-Command-1.0.22-0a406569.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0p0cm84eXdMbmJWUzN5UWRuaWd3UTRiMHYvbUlwWFNreU5ER1phM3VKMG1lS01pbmtJTVlVbWRPZThRdHlGWWZtWlpQUzI1cjRiR1VlaHFUNS83MEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE5ODY3CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjIzLTBjNWIxZGQ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjMKbjJQM0RUamRHMVJnRFlSNGRCQUtVZU0yY2ZuNjkzNm5KK2lNa1M1enNtY3hsZExMbWRIVTlMY3h1NkVDQkNEaGJpOE5hN1lqN0RiRitmV29wTE9tRHc9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.23/AI-Mee-Command-1.0.23-0c5b1dd4.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "1.0.23",
-  "notes": "Updates Command to official Buzz v1.0.11 with faster startup and Markdown, redesigned channel settings, and Docs previews.",
-  "pub_date": "2026-12-06T01:18:09Z",
+  "version": "1.0.24",
+  "notes": "Adds Pi hook working-directory support and updates Serde JSON in the Command desktop and command helper.",
+  "pub_date": "2026-12-07T18:36:27Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0p0cm84eXdMbmJWUzN5UWRuaWd3UTRiMHYvbUlwWFNreU5ER1phM3VKMG1lS01pbmtJTVlVbWRPZThRdHlGWWZtWlpQUzI1cjRiR1VlaHFUNS83MEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE5ODY3CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjIzLTBjNWIxZGQ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjMKbjJQM0RUamRHMVJnRFlSNGRCQUtVZU0yY2ZuNjkzNm5KK2lNa1M1enNtY3hsZExMbWRIVTlMY3h1NkVDQkNEaGJpOE5hN1lqN0RiRitmV29wTE9tRHc9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.23/AI-Mee-Command-1.0.23-0c5b1dd4.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0w2eGtJRFB5dGRUcUtsejBVcHptT2QrRjZ5Zmd6UTVZZlllaVZJTEdmVVFkK2UxRlZKNXRJQ01vUFQ3Z2VzYlRFbTgvTUpHRk5lWk40VVE3UFZha1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY4NTYzCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjI0LTBjM2E2NzVmLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjQKOTRHL01NY1Z1YkJZL1hTRCtxR21vSHpCZ1Z3TWxycTRPQ0E3eTZvbnoxRTlBQk5VVnZuMzk5RTl6VE5qMTh5RFNRSnRpNFdmTGprSE94Zmw4MVNlQVE9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.24/AI-Mee-Command-1.0.24-0c3a675f.app.tar.gz"
     }
   }
 }

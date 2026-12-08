@@ -1,11 +1,11 @@
 {
-  "version": "1.0.24",
-  "notes": "Adds Pi hook working-directory support and updates Serde JSON in the Command desktop and command helper.",
-  "pub_date": "2026-12-07T18:36:27Z",
+  "version": "1.0.25",
+  "notes": "Restores private-channel mentions for eligible Pi agents and removes the word cap on replies to everyone.",
+  "pub_date": "2026-12-08T09:41:30Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0w2eGtJRFB5dGRUcUtsejBVcHptT2QrRjZ5Zmd6UTVZZlllaVZJTEdmVVFkK2UxRlZKNXRJQ01vUFQ3Z2VzYlRFbTgvTUpHRk5lWk40VVE3UFZha1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY4NTYzCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjI0LTBjM2E2NzVmLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjQKOTRHL01NY1Z1YkJZL1hTRCtxR21vSHpCZ1Z3TWxycTRPQ0E3eTZvbnoxRTlBQk5VVnZuMzk5RTl6VE5qMTh5RFNRSnRpNFdmTGprSE94Zmw4MVNlQVE9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.24/AI-Mee-Command-1.0.24-0c3a675f.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0tKRWZ5K3JYWmo1TzBGVmY1UTFuV2o5bXFpNFBJTW9oUFhkY1l5UE5kT0hPNE5qRUpwRlQ1ejFBYWJoazQwS2NFRERDTk52c1BSVFFoWE53ZXdyV3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzIyODU3CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjI1LTBkMjA5NjlmLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjUKZko3NERIYmEzTzdsNnlyNnJodEtDd2UxVkpTTkxzNUhOTmRwSzBKbHJtYTZnRUFLUHNtVFFFVE9VNkY3S3NndUFRTWt5N3h6eWpKUndUa0s4alYvRGc9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.25/AI-Mee-Command-1.0.25-0d20969f.app.tar.gz"
     }
   }
 }

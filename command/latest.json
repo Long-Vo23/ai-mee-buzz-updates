@@ -1,11 +1,11 @@
 {
-  "version": "1.0.28",
-  "notes": "Adds Bitbucket Server pull request previews and a Settings icon for Command Link Previews.",
-  "pub_date": "2026-12-09T17:17:28Z",
+  "version": "1.0.29",
+  "notes": "Restores teammate mentions for agents configured to respond to Anyone or Specific people.",
+  "pub_date": "2026-12-09T18:08:26Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0lPZHhCS0JFdjJpT0pFcDU1bnB3QXhFbjFLa2F0STFXT0dhS3NrZlBFUFR4a1RKYWtCbzBxcnhuWTFHdkpxUldIVWF0TFZKU29ZcEd0Q2ZQcHNQZ3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM2NTMxCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjI4LTlhMDIyYzRlLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjgKM0RvcVhidTZ3OHNWSWJ6K0RudFFkQ1ZFTHBEdVhWZ3UvSk1HZ2gwRmZBK1NpVkdVS3FHejRhcUJDSzZSVEZQRnFGS0VTMzh1NlFsTFhRV0RBU1kwQmc9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.28/AI-Mee-Command-1.0.28-9a022c4e.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0JJOXVlTVlCbXN5OGI2QTlwUVdnMHE5d2hHL3hiajd4YXdBQS9wc0xmNnJONG9XQ1Z5L2M4NFlRWGo1cDNEZVcwMW1CbWpoUmNtNGVZRlFTdHg3NUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM5NTg0CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjI5LWEyOTczYjE3LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjkKT3ZxZWJWZzJJVWIrNDZaMkpXNHhoaFczOTU4Vmt2dm1QQVgwaVloR2JoVXJsNEgxektmVzUwenZxU3BaSWxsWlBmMWc4c1hyM3BIdXhlYnF4b0xPREE9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.29/AI-Mee-Command-1.0.29-a2973b17.app.tar.gz"
     }
   }
 }

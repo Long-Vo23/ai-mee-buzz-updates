@@ -1,11 +1,11 @@
 {
-  "version": "1.0.27",
-  "notes": "Adds the optional Command Link Previews plugin for Hub, Bitbucket and large inline photos.",
-  "pub_date": "2026-12-09T10:21:16Z",
+  "version": "1.0.28",
+  "notes": "Adds Bitbucket Server pull request previews and a Settings icon for Command Link Previews.",
+  "pub_date": "2026-12-09T17:17:28Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0R3L25BcncxekxzK1FvdUp4Zm1SY29YbFVWVkdXek4yNlVxdjh5Vk9UMG5FZm1USFJ3WkdONVc4N0piL1Q2WGVyR0hKUHJDWXA3elU5S29YT0NIbXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODExNjI3CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjI3LTViNjI5OTE2LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjcKcVYvajFaN28zcjRHbDhZYmdZK2J6d1JCYUR3VE5QRS84Z21OM00zd2dzTXlGNWFER1BoanJUTU1KeWxlNjErc0FaK1ljaVNmNVpTV3hSSDErYW81Q0E9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.27/AI-Mee-Command-1.0.27-5b629916.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0lPZHhCS0JFdjJpT0pFcDU1bnB3QXhFbjFLa2F0STFXT0dhS3NrZlBFUFR4a1RKYWtCbzBxcnhuWTFHdkpxUldIVWF0TFZKU29ZcEd0Q2ZQcHNQZ3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM2NTMxCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjI4LTlhMDIyYzRlLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjgKM0RvcVhidTZ3OHNWSWJ6K0RudFFkQ1ZFTHBEdVhWZ3UvSk1HZ2gwRmZBK1NpVkdVS3FHejRhcUJDSzZSVEZQRnFGS0VTMzh1NlFsTFhRV0RBU1kwQmc9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.28/AI-Mee-Command-1.0.28-9a022c4e.app.tar.gz"
     }
   }
 }

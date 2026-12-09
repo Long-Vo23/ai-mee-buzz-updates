@@ -1,11 +1,11 @@
 {
-  "version": "1.0.26",
-  "notes": "Integrates Buzz 1.0.14 with faster startup, sidebar and composer, while keeping full inline replies and Command’s existing agent settings.",
-  "pub_date": "2026-12-09T06:57:43Z",
+  "version": "1.0.27",
+  "notes": "Adds the optional Command Link Previews plugin for Hub, Bitbucket and large inline photos.",
+  "pub_date": "2026-12-09T10:21:16Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0NxS09qRUhyL21nQkZ5anV3RFNvcjBSOVZnaHg4Zm9ENHhTR25CL0MyQVVYSkpBdlRGVzhrSE5sdzNoUkIyYVpkb29LZXhLTFFOYVR6TEJ6aVpPcHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk5NDM5CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjI2LWE2ODUzZjUzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjYKY05ibVJ3Z280WnJyMFYwS05iaWhUaFlyK1hIYStyaE9JY2JWU2tQYmlqWkxObjhlcHhoUmhnVHJCRjNTVUd2b1RjWkhJVmE4YzdtK0xDQnQ0VzFlQVE9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.26/AI-Mee-Command-1.0.26-a6853f53.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0R3L25BcncxekxzK1FvdUp4Zm1SY29YbFVWVkdXek4yNlVxdjh5Vk9UMG5FZm1USFJ3WkdONVc4N0piL1Q2WGVyR0hKUHJDWXA3elU5S29YT0NIbXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODExNjI3CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjI3LTViNjI5OTE2LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjcKcVYvajFaN28zcjRHbDhZYmdZK2J6d1JCYUR3VE5QRS84Z21OM00zd2dzTXlGNWFER1BoanJUTU1KeWxlNjErc0FaK1ljaVNmNVpTV3hSSDErYW81Q0E9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.27/AI-Mee-Command-1.0.27-5b629916.app.tar.gz"
     }
   }
 }

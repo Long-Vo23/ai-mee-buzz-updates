@@ -1,11 +1,11 @@
 {
-  "version": "1.0.25",
-  "notes": "Restores private-channel mentions for eligible Pi agents and removes the word cap on replies to everyone.",
-  "pub_date": "2026-12-08T09:41:30Z",
+  "version": "1.0.26",
+  "notes": "Integrates Buzz 1.0.14 with faster startup, sidebar and composer, while keeping full inline replies and Command’s existing agent settings.",
+  "pub_date": "2026-12-09T06:57:43Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0tKRWZ5K3JYWmo1TzBGVmY1UTFuV2o5bXFpNFBJTW9oUFhkY1l5UE5kT0hPNE5qRUpwRlQ1ejFBYWJoazQwS2NFRERDTk52c1BSVFFoWE53ZXdyV3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzIyODU3CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjI1LTBkMjA5NjlmLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjUKZko3NERIYmEzTzdsNnlyNnJodEtDd2UxVkpTTkxzNUhOTmRwSzBKbHJtYTZnRUFLUHNtVFFFVE9VNkY3S3NndUFRTWt5N3h6eWpKUndUa0s4alYvRGc9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.25/AI-Mee-Command-1.0.25-0d20969f.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0NxS09qRUhyL21nQkZ5anV3RFNvcjBSOVZnaHg4Zm9ENHhTR25CL0MyQVVYSkpBdlRGVzhrSE5sdzNoUkIyYVpkb29LZXhLTFFOYVR6TEJ6aVpPcHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk5NDM5CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjI2LWE2ODUzZjUzLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjYKY05ibVJ3Z280WnJyMFYwS05iaWhUaFlyK1hIYStyaE9JY2JWU2tQYmlqWkxObjhlcHhoUmhnVHJCRjNTVUd2b1RjWkhJVmE4YzdtK0xDQnQ0VzFlQVE9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.26/AI-Mee-Command-1.0.26-a6853f53.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "1.0.29",
-  "notes": "Restores teammate mentions for agents configured to respond to Anyone or Specific people.",
-  "pub_date": "2026-12-09T18:08:26Z",
+  "version": "1.0.30",
+  "notes": "Shows queued mentions sooner and tunes auto-compaction for Claude Code and Codex.",
+  "pub_date": "2026-12-10T09:56:50Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0JJOXVlTVlCbXN5OGI2QTlwUVdnMHE5d2hHL3hiajd4YXdBQS9wc0xmNnJONG9XQ1Z5L2M4NFlRWGo1cDNEZVcwMW1CbWpoUmNtNGVZRlFTdHg3NUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM5NTg0CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjI5LWEyOTczYjE3LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMjkKT3ZxZWJWZzJJVWIrNDZaMkpXNHhoaFczOTU4Vmt2dm1QQVgwaVloR2JoVXJsNEgxektmVzUwenZxU3BaSWxsWlBmMWc4c1hyM3BIdXhlYnF4b0xPREE9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.29/AI-Mee-Command-1.0.29-a2973b17.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0VBOHVIVlQreUI0VVkwTjZ2V1dvTTlNbkpGTDFESnp3QlVKTnpHaFdNWEdqZTFKL05YUjN0bDNpdnRWaThGQlF6ekNSVHhIV1pRWTNkZlh4T255aHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk2NTQwCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjMwLTczZmFkNGExLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzAKTjNwOFdqM2ZVTnA2dmV6SW93QWVHb0JncW5ROUNUTFdxRWRManBicE1YVmtvVGtNMkw2ZDllMmdMTzduNGFFR1lHVUtDRzNYWEVQWEpWK0Z5VHB3QVE9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.30/AI-Mee-Command-1.0.30-73fad4a1.app.tar.gz"
     }
   }
 }

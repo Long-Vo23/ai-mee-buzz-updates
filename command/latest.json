@@ -1,11 +1,11 @@
 {
-  "version": "1.0.30",
-  "notes": "Shows queued mentions sooner and tunes auto-compaction for Claude Code and Codex.",
-  "pub_date": "2026-12-10T09:56:50Z",
+  "version": "1.0.31",
+  "notes": "Updates to Buzz 1.0.15 and preserves Command responder settings, private Pi replies, and the existing Command features.",
+  "pub_date": "2026-12-11T05:10:55Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0VBOHVIVlQreUI0VVkwTjZ2V1dvTTlNbkpGTDFESnp3QlVKTnpHaFdNWEdqZTFKL05YUjN0bDNpdnRWaThGQlF6ekNSVHhIV1pRWTNkZlh4T255aHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk2NTQwCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjMwLTczZmFkNGExLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzAKTjNwOFdqM2ZVTnA2dmV6SW93QWVHb0JncW5ROUNUTFdxRWRManBicE1YVmtvVGtNMkw2ZDllMmdMTzduNGFFR1lHVUtDRzNYWEVQWEpWK0Z5VHB3QVE9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.30/AI-Mee-Command-1.0.30-73fad4a1.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0p1QjlvYVE5c2FLOG5kUUNrclZDYVdFalF4cTZUdGt1T0kvc1ZmWFNLVTkzTEtIWmZNR2p4Tk0xZDFydzVtOGRoL1FLSzBuTnF2ZzUyS2VkZE8rT3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY1NzgzCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjMxLTIzYTZhNDQxLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzEKK21PcGpLcUdDdDEwTzVjRFNQSnA0aFd6SXlubVZXV3Z2QTkxdm1iZVB4YlBhVlRuSnVxVG16c3UvbWhIa3AraE5Id2RRQXVteS9FRkN6VWwzY2VFQ0E9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.31/AI-Mee-Command-1.0.31-23a6a441.app.tar.gz"
     }
   }
 }

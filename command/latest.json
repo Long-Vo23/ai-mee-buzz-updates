@@ -1,11 +1,11 @@
 {
-  "version": "1.0.31",
-  "notes": "Updates to Buzz 1.0.15 and preserves Command responder settings, private Pi replies, and the existing Command features.",
-  "pub_date": "2026-12-11T05:10:55Z",
+  "version": "1.0.32",
+  "notes": "Adds inline canvases, agent Marketplace search and forwarding to group DMs and Solo. Keeps tools available to running Codex sessions during updates.",
+  "pub_date": "2026-12-12T07:49:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0p1QjlvYVE5c2FLOG5kUUNrclZDYVdFalF4cTZUdGt1T0kvc1ZmWFNLVTkzTEtIWmZNR2p4Tk0xZDFydzVtOGRoL1FLSzBuTnF2ZzUyS2VkZE8rT3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY1NzgzCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjMxLTIzYTZhNDQxLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzEKK21PcGpLcUdDdDEwTzVjRFNQSnA0aFd6SXlubVZXV3Z2QTkxdm1iZVB4YlBhVlRuSnVxVG16c3UvbWhIa3AraE5Id2RRQXVteS9FRkN6VWwzY2VFQ0E9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.31/AI-Mee-Command-1.0.31-23a6a441.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0tCeTlvbGJrTFVnSnJaNkdvU2JRODZMMnRoVjNVY3pyZVRmNkVkRCtGMWMzWTdVQVFieE1oMWxGR0F4anlyRm5CTGJybXBpMXFWMUh4OHp0TXQ4UGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDYxNjgyCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjMyLWM1NThlZTY2LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzIKLzNRQ3ZYbndvWXlmaitsdi9EZHhSSzYwbkh1NlpEbHE4a0NwamN1S2g3VHVUK3VyL3FGSkNrL0liOUZzUThONzZUeWFRQ0NEb0Fnd3RSMVVSaVBzQ3c9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.32/AI-Mee-Command-1.0.32-c558ee66.app.tar.gz"
     }
   }
 }

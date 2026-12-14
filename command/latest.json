@@ -1,11 +1,11 @@
 {
-  "version": "1.0.32",
-  "notes": "Adds inline canvases, agent Marketplace search and forwarding to group DMs and Solo. Keeps tools available to running Codex sessions during updates.",
-  "pub_date": "2026-12-12T07:49:00Z",
+  "version": "1.0.33",
+  "notes": "Opens images without loading the full thread. Earlier images load as you navigate, and the comments panel shows long reports in smaller groups.",
+  "pub_date": "2026-12-14T04:42:36Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0tCeTlvbGJrTFVnSnJaNkdvU2JRODZMMnRoVjNVY3pyZVRmNkVkRCtGMWMzWTdVQVFieE1oMWxGR0F4anlyRm5CTGJybXBpMXFWMUh4OHp0TXQ4UGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDYxNjgyCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjMyLWM1NThlZTY2LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzIKLzNRQ3ZYbndvWXlmaitsdi9EZHhSSzYwbkh1NlpEbHE4a0NwamN1S2g3VHVUK3VyL3FGSkNrL0liOUZzUThONzZUeWFRQ0NEb0Fnd3RSMVVSaVBzQ3c9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.32/AI-Mee-Command-1.0.32-c558ee66.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0FmN2t4TDdjMVB5VHova1BDSE1BNDRWemU4dk4xY24rNFFNTXdncGNOTkR5UDVhV2tHUmdsYWlTdGh4RDNRdU1ncEhESXVzMWVoUUZkOXRVVU51bkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjIzMTg4CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjMzLWJmYzFkYzU5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzMKbDhtdk1SczJDS3Z5YVFOMTkrekJsUU50cnlkbXBtL3VvamdNbnFqWU4xY0xrTkN1V0RNTHUrZTJodDJmNlZlWjdzMEt1UW1zTEIwOWw1VTRrUmVqQ1E9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.33/AI-Mee-Command-1.0.33-bfc1dc59.app.tar.gz"
     }
   }
 }

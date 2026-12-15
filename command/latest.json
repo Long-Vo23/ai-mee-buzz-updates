@@ -1,11 +1,15 @@
 {
-  "version": "1.0.33",
-  "notes": "Opens images without loading the full thread. Earlier images load as you navigate, and the comments panel shows long reports in smaller groups.",
-  "pub_date": "2026-12-14T04:42:36Z",
+  "version": "1.0.34",
+  "notes": "Saved messages, agent memory editing and inline audio.",
+  "pub_date": "2026-12-15T11:05:26Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0FmN2t4TDdjMVB5VHova1BDSE1BNDRWemU4dk4xY24rNFFNTXdncGNOTkR5UDVhV2tHUmdsYWlTdGh4RDNRdU1ncEhESXVzMWVoUUZkOXRVVU51bkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjIzMTg4CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjMzLWJmYzFkYzU5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzMKbDhtdk1SczJDS3Z5YVFOMTkrekJsUU50cnlkbXBtL3VvamdNbnFqWU4xY0xrTkN1V0RNTHUrZTJodDJmNlZlWjdzMEt1UW1zTEIwOWw1VTRrUmVqQ1E9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.33/AI-Mee-Command-1.0.33-bfc1dc59.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0Z6dkRsS1NSYjhld1JheExQNGhyK1hraGpVZEczekhuSldhNlVDbGdoczUwSm1xODBRWDI1Q2ZDZzQwSzJGdXFqS2Fnd2orKzRQazE5TmNCUmJBK1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMyMzQwCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM0LTE4MzcyOTJkLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzQKQzJ1VWVLdkZOWTJDQ0xiaTkwbnMrbFpEaFlVazF1eEgwNVlEcVY0TGlhWDZuT1JYdXJDdDdsM0hXWGlnY2NWWGNBMjhkdWtnR3djZThRc29tT1MvQnc9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.34/AI-Mee-Command-1.0.34-1837292d.app.tar.gz"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0xrWllwalRFSWpSVDFLRExoQmVCVUJ2bENGazVrYVR2N1RlRWpGaEVQTHJCT3BJaFROYSs3ZHdvRG9IbjR1eVBNRWZUdE1qQ2hQL1JvSXphYjBwc1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMyNjMzCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM0LWxpbnV4LWFtZDY0LmRlYgl2ZXJzaW9uOjEuMC4zNAo5OWVnaXdrekprNGd4bnFBQ3dKUDFray81RXE4Zm9iQnZiUVRiVWVZR09YenpJVDlZTWc2K090dkhuNTkwZWdWWjRUZkNzbkRZZytxUGFVT2Q2UVZCZz09Cg==",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.34/AI-Mee-Command-1.0.34-linux-amd64.deb"
     }
   }
 }

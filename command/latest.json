@@ -1,15 +1,15 @@
 {
-  "version": "1.0.34",
-  "notes": "Saved messages, agent memory editing and inline audio.",
-  "pub_date": "2026-12-15T11:05:26Z",
+  "version": "1.0.35",
+  "notes": "Mac users can choose a Claude proxy or subscription per agent.",
+  "pub_date": "2026-12-16T09:15:13Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0Z6dkRsS1NSYjhld1JheExQNGhyK1hraGpVZEczekhuSldhNlVDbGdoczUwSm1xODBRWDI1Q2ZDZzQwSzJGdXFqS2Fnd2orKzRQazE5TmNCUmJBK1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMyMzQwCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM0LTE4MzcyOTJkLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzQKQzJ1VWVLdkZOWTJDQ0xiaTkwbnMrbFpEaFlVazF1eEgwNVlEcVY0TGlhWDZuT1JYdXJDdDdsM0hXWGlnY2NWWGNBMjhkdWtnR3djZThRc29tT1MvQnc9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.34/AI-Mee-Command-1.0.34-1837292d.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY08wb0ZEcmpGdXBreEVkbVhHZzVKR1NlZW9WYXlJVUVKRW90ZkJnWkR4V3RUTExkZis2b1B5Q0JzRTVOeTlrTmNETnJQRjZQUW45UmNpald5OWxCRHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwMDc1CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM1LThkYWE0YjM2LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzUKWkVpbWJXdEpDbm9kZDhNQUduNHNTTnBGS1QrWjk4UDZlb0lxR0RNcW4yNFFRVGpOTk40dW1zOFdWdWlSVlF3UzFtb21xNlE5UDh2L1hyanZVd284RGc9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.35/AI-Mee-Command-1.0.35-8daa4b36.app.tar.gz"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0xrWllwalRFSWpSVDFLRExoQmVCVUJ2bENGazVrYVR2N1RlRWpGaEVQTHJCT3BJaFROYSs3ZHdvRG9IbjR1eVBNRWZUdE1qQ2hQL1JvSXphYjBwc1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMyNjMzCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM0LWxpbnV4LWFtZDY0LmRlYgl2ZXJzaW9uOjEuMC4zNAo5OWVnaXdrekprNGd4bnFBQ3dKUDFray81RXE4Zm9iQnZiUVRiVWVZR09YenpJVDlZTWc2K090dkhuNTkwZWdWWjRUZkNzbkRZZytxUGFVT2Q2UVZCZz09Cg==",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.34/AI-Mee-Command-1.0.34-linux-amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0lyUVNRUTdPUmJTakQwNFdDMi9lTkRCTVh3dGw3UlU4ekxZVWdhdzdxKzNJL2wrVkNaL1FXY05jTlZyckI4dXZIVkVoQUNaL3kyckcyb1I1VXRralFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEyNTEyCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM1LWxpbnV4LWFtZDY0LmRlYgl2ZXJzaW9uOjEuMC4zNQpGUWpIT0FQVTAvMUU3RzVoQ2JPd2thbDA3Vm1FYUIxdjZ1bFltMnZUbVUzSzFPWlZEeWFVdzF4SGI0L0dDWVZJQm5YVjJEQkc3YmdBUEMvU0pLSkJEZz09Cg==",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.35/AI-Mee-Command-1.0.35-linux-amd64.deb"
     }
   }
 }

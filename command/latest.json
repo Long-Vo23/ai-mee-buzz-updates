@@ -10,6 +10,10 @@
     "linux-x86_64-deb": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0lBbWwvTVhJdUZuOC9PeGIvVHlMQTZ6WWkzYm9kWGIrdGtyaWhucG9DSGlZcWIzYm80cTlZNlVWOUR5OHNTd3hFcElKeC93QlB5Vk02SHB1Z2N0TVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk4OTIwCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM2LWxpbnV4LWFtZDY0LmRlYgl2ZXJzaW9uOjEuMC4zNgpSVGRFK3NiZXNGSnM4VmZ1SHFzYzdZdEltYlJySjA3b0tYckFidDVuMVJNUGV5dXZvckl3VFMxYk9KbnFuMjB0eFpKcjJXVTVnVEVBSU1jL0p2OTFEUT09Cg==",
       "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.36/AI-Mee-Command-1.0.36-linux-amd64.deb"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0Mrb0wzQVBoR241d2pHTVkrbmJ6VytjSTN0REx0d3plcmZVKys4cXlCVklYYy9taUlhdm1YM1dKc05PZ1VRS2txTEp2eHNHN1hXZ2tqcGdubGFuL1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA1MzEzCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM2LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zNgpTdHZxaHd5cmQwSW1NcjNkZGpobmJUSDBnV0JKVkxMRnBNVVV4M3REOG8rOGo2Y3NuRCtmZGwrb0FtaUoxWDVBZ3hFeFZ3VzJENExzRFFTVzYvaXlCZz09Cg==",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.36/AI-Mee-Command-1.0.36-windows-x64-setup.exe"
     }
   }
 }

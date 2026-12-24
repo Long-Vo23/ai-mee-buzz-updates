@@ -1,19 +1,19 @@
 {
-  "version": "1.0.37",
-  "notes": "Mac users can switch between named Claude Code logins and saved proxies. Windows adds the built-in Browser. All three platforms include agent delivery fixes.",
-  "pub_date": "2026-12-19T18:46:01Z",
+  "version": "1.0.38",
+  "notes": "Fixes Claude Code browser sign-in for named Mac accounts and adds cancel and retry. Improves thread scroll position and large screenshot handling for agents.",
+  "pub_date": "2026-12-24T04:09:19Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0d0WGV2V3NJLzhQKzFBcDNhejR3TktEekUyMWxBMEJqMEVWY1FGd2hYNW91aUNSQ2kxZ3d1T2JEb1IrbnJkM21IenpvZHBFUkFQV3dsVjhnMFBUZUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA0OTQxCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM3LWM0MDdjZDIxLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzcKWTJYaEd1Mm0wLzRnNjVDMUFucGNlSCt0NHo0RXh5aENnY2hJZzRGMk9lemRNNm9DZ1BaNkJ1V01KdnZNUHNVbkEwUnhqSkZ1bEVUbFgyWEMzdGhJQkE9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.37/AI-Mee-Command-1.0.37-c407cd21.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0Z5TU9xVzBBRTRmWTBhYjBoY0c4MmJGWVRiQjRpWWVJOXNxSjVRUitIY1IxWWFYMkFPc1hKREh4RGd2Q0t6LzRrSVRoTnB5VzhjQjBFaUdSYWRzRlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg1MzQwCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM4LWI1NGNmNmMwLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzgKVG5lV3NjNGJUN3kxUGJJTG5LRmdmazRza3ppeGFMZFBucU5sM2orT0EyWlBybWtwRGJDbVNGSjJsMjBVeFpWRjdyblk2T0dYVGc1OEdhYVQ4c0RhQ3c9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.38/AI-Mee-Command-1.0.38-b54cf6c0.app.tar.gz"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0g0VFNCWjZXVk1Nb2N2YTBKK21zK2VNK0loWjdYMkk1TTRubGxvMHo2TDVFZkZTM3JNUDZPd1FWVGwwTGVYSWVOTGg1WjMwdlcxWnpCNE5rRGVYdlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA1OTU5CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM3LWxpbnV4LWFtZDY0LmRlYgl2ZXJzaW9uOjEuMC4zNwpzTDY0WHN2RjRKWFdmZnZNTEhoTWdhN2M0UE1uSVVLOHJNNXo3cWtpdEp3aUFwWkxXZlNFcVJ2Y1VWYWE0QzJhOXVGcE83K3NNRGw1dmlVMjJVekpBQT09Cg==",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.37/AI-Mee-Command-1.0.37-linux-amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY05iTVV0eTArcDFuTjh3anNkNjdnWTZBU1crbFVwSGtLZGd2dWRHcUdnYXVBVFBURi95Slc1YkhHOW10UzRmSnR1RHVHUnVmOVpwR0ErNDFybDVseVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg1MTE0CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM4LWxpbnV4LWFtZDY0LmRlYgl2ZXJzaW9uOjEuMC4zOAo3dDhoNmtEakxhWHBneEpyWW9iWE5jdjRPYk5rcGVRL2N0ZklybENMR0FmSmFXZUNsR20wT1ByWTh5cFlKVFVMSU05VFEzS2VTak9yQmJFZW5NRjZCQT09Cg==",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.38/AI-Mee-Command-1.0.38-linux-amd64.deb"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY1BvMzBoeXhIRHYxR2pwL2huZWxnRnZBcEl1blowZUZFL1ZYOTNrZE1Sc1BqbkRPc2J5ZTRBbzNrT2xLWlJRSzlMc29QVHYyU3JFcEFRTStsUUhGekFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA1ODk0CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM3LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zNwpBRktqRXFvbkEwNEhuRkxvZ3Y2Nm11bGpYallaWTVCalg1WVladGMwRlhOdUdIR1IwNXBzUFd2TW5EaGQ2aEF3SUlhTTFoMkhxZk4weFkyd256RGJBUT09Cg==",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.37/AI-Mee-Command-1.0.37-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0l5RFBGSXdULzgrempCZVh3SEppTU5HcjBUWEpFU2RCUmFMTDNqMzJIN0paNkxMRlJkZTFkOE9MeW9FU1NmNHBHbEp2UnUyc2tFOGdLQzNyaDZPeWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg1MTEyCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM4LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zOApJc1NoU3B1K2pMZkVTczRSc0JMQ3NOcFQybjdkbFRvYzZxV3Z5Tmh4dHpJNENFa2pFVktzS1ltSkFIY2QrY3RaTDZISkRUb1dnNGljSVNTbHlTbGZEQT09Cg==",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.38/AI-Mee-Command-1.0.38-windows-x64-setup.exe"
     }
   }
 }

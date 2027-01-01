@@ -1,19 +1,19 @@
 {
-  "version": "1.0.39",
-  "notes": "Updates to Buzz 1.0.23 with improved search highlighting for accented words and camelCase names.",
-  "pub_date": "2026-12-30T21:00:40Z",
+  "version": "1.0.40",
+  "notes": "Updated",
+  "pub_date": "2027-01-01T19:05:05Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0puaE9ySGp4U0owdUhscGFhWEVZdHBjQUgxUDUxU2RPQnV3SUd1dUVFZFlGT1phb0RoOGQyWTZrWUs3b2xyZGdGQWo0V2Rkc1B5Q0ZSbkpNT0c0c0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY0MzI3CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM5LTU5NWI3ZmVkLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMzkKM0RtaUVJNGFsQ3dZWGM4Y1NpTkM5SE1rZXo3TzJMR3dLN3Z5dXZSbDVEQ1g2cUR3Q1RzMExSeE1SZVhVYjR4SDlvdVhLWEVzOFFkYlZXaTM4ekcwQkE9PQo=",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.39/AI-Mee-Command-1.0.39-595b7fed.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0FDTDBNUUhhNDFTS2ZYb1Z3bm5kKzRkUGFwRkVOaXlGYktMeXhkcEt5Z0xLYS9EUThNSkJzak5Tc0dwNHRDdi96c1hrVjhkVm9JOWkydG4zMFBFTHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI5ODgxCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjQwLTk2Yzc4YTQ3LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuNDAKSUtERGI3emlUaEFOT3JNWEtZMWZpc0hrZ3pDTnJITGhHQUtJaEMxWFRlRjU4ZnJJTHpieDJGdmFxV3JyYzFqdUpzc2FHRzRlV21kdDVRaDVsMEszREE9PQo=",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.40/AI-Mee-Command-1.0.40-96c78a47.app.tar.gz"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0tIcjA3Q2wwWUxYdW9tc1k3NkswOUp4Nllybm5xd08yODJDMklyOGxCb0p3WUhNRTJoOFkwWDFkcUlyNGJES1loUCt5c1ZzR243WVNhNFhWelNPQXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY0NDQwCWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM5LWxpbnV4LWFtZDY0LmRlYgl2ZXJzaW9uOjEuMC4zOQo3TEtSWWpLZ28zQkJrRzRaTjZua3o5NjFyMjdNM0U4Y0ovVDFDaDYvK1Q2S01rRlExdUFSRWNEajljdUtFU251aHc5WDVhTVhKanNUNFI1bUpGZ2ZEUT09Cg==",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.39/AI-Mee-Command-1.0.39-linux-amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0FFa09UTkcvOWIwSWVwTVVEZGxMcC9uM0FSeVp2UXFUeEtYbGZUbng0Y2RGZmxwbXBRRUdMeEFyWi9rQStYN0szSWY0eml2ZHAzWTc2bHVUcUNFblF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODMwMjQ1CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjQwLWxpbnV4LWFtZDY0LmRlYgl2ZXJzaW9uOjEuMC40MApUMTFReU5EMUc2UUtRbWw5Z2tOdEUxektlMnZZYlVzS29hK1dwWXVhWGVrZ0NHbHB5Zi83KzhTUFN2NEVuUzdNck9kUG9zeEJJTlBnS2xWeGovS3VBQT09Cg==",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.40/AI-Mee-Command-1.0.40-linux-amd64.deb"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0Y2bmZXU0dZNnI0OTRlUURaV3I3bWIzM0VRcGMvSnpHZkZpWDdtcXJjZHJYZTVkR0tHUzF1MW9Tb01zek9WTmVUbmx0SXk3UEhReE9nRWcyUG9LcWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY0MzY3CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjM5LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zOQp6K2ppTWhKTm56dm83azZCaTFPeWZNK3d6RThPcDE3eTZDYmJGbGhZUHVxNFhuUHNhalk5WjNPM2lnVTlSSW1RcGpjVTZ5VkZkQmxzaVMxWWNmY09BUT09Cg==",
-      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.39/AI-Mee-Command-1.0.39-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK21xVjRlNW5hY0l1K2tJMmVMYzBIQzRTVk02U1JKNUxDUzhZQjdQem42VENLR2NzalhaTFVieEx3RFUyWWtkZG1PSDhDanhmZlNqLytpUFlZbUxZejRRL1RwZ2hZV2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODMwMTE2CWZpbGU6QUktTWVlLUNvbW1hbmQtMS4wLjQwLXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC40MApQdWl2S0ZPblc1eHYvbWtObG9YS0V5TEl1VVhPcTdmT0hvbVM3VXp2aWxtdXFtY1ZOSUpmbzB0UElyNm0vVjVuM0FrZ1BlL3NvNVdOczI3d0FPSUtDZz09Cg==",
+      "url": "https://github.com/Long-Vo23/ai-mee-buzz-updates/releases/download/ai-mee-command-v1.0.40/AI-Mee-Command-1.0.40-windows-x64-setup.exe"
     }
   }
 }
